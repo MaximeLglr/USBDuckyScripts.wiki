@@ -1,7 +1,7 @@
 # Chrome password stealer:
 ### /!\ ETHICAL USE ONLY: I am not responsible in any way for the use you make of this payload. Make sure to only use this on someone if you have their permission, or use on your own devices.
 
-This was made for relatively fast devices. If you intend to use this on slower machines, feel free to tweak it by increasing the delay between entries.
+This is intended for relatively fast devices. If you intend to use this on slower machines, feel free to tweak it by increasing the delay between entries.
 ### Use:
 You will first have to edit the text file and replace the capital text in brackets by the following information:
 - The email you wish to send the password file from (Please do not use your main email address)
