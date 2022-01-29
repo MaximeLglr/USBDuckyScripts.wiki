@@ -1,5 +1,5 @@
 ### /!\ Only works on Google Chrome
-For leagal reasons, please make sure you have someone's permission before accessing their machine.
+For legal reasons, please make sure you have someone's permission before accessing their machine.
 This is intended to be used as a joke. With their permission, you could change the victim's default webpage to something funny (i.e. [this](https://www.youtube.com/watch?v=dQw4w9WgXcQ)).
 ### Use:
 You will first have to edit the text file and replace the default link with the one you want the victim to land on.
